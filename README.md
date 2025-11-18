@@ -96,59 +96,59 @@ You'll see initialization steps, then you can start asking questions!
 ### Example Session
 
 ```
-🚀 Initializing AmbedkarGPT...
+Initializing AmbedkarGPT...
 
-📄 Loading speech.txt...
-✓ Loaded 1 document(s)
+Loading speech.txt...
+Loaded 1 document(s)
 
-✂️  Splitting text into chunks...
-✓ Created 5 text chunks
+Splitting text into chunks...
+Created 5 text chunks
 
-🧠 Loading embedding model...
-✓ Embedding model ready
+Loading embedding model...
+Embedding model ready
 
-💾 Creating vector database...
-✓ Vector database created and persisted
+Creating vector database...
+Vector database created and persisted
 
-🤖 Connecting to Ollama (Mistral 7B)...
-✓ Ollama connection successful
+Connecting to Ollama (Mistral 7B)...
+Ollama connection successful
 
-🔗 Building QA chain...
-✓ QA chain ready
+Building Q&A chain...
+Q&A chain ready
 
 ============================================================
-🎯 AmbedkarGPT is ready! Ask questions about the speech.
+AmbedkarGPT is ready! Ask questions about the speech.
 Type 'quit' or 'exit' to end the session.
 ============================================================
 
-❓ Your question: What is the real remedy according to Ambedkar?
+Your question: What is the real remedy according to Ambedkar?
 
-🔍 Searching and generating answer...
+Thinking...
 
-💡 Answer:
+Answer:
 According to the text, the real remedy is to destroy the belief in the 
 sanctity of the shastras. Ambedkar argues that as long as people believe 
 the shastras are sacred and infallible, they will never be able to get 
 rid of caste.
 
-📚 (Based on 3 relevant text chunks)
+(Based on 3 relevant text chunks)
 ------------------------------------------------------------
 
-❓ Your question: What analogy does he use about social reform?
+Your question: What analogy does he use about social reform?
 
-🔍 Searching and generating answer...
+Thinking...
 
-💡 Answer:
+Answer:
 Ambedkar compares social reform to the work of a gardener who constantly 
 prunes the leaves and branches of a tree without ever attacking the roots. 
 This suggests that superficial reforms don't address the fundamental problem.
 
-📚 (Based on 3 relevant text chunks)
+(Based on 3 relevant text chunks)
 ------------------------------------------------------------
 
-❓ Your question: quit
+Your question: quit
 
-👋 Thanks for using AmbedkarGPT. Goodbye!
+Thanks for using AmbedkarGPT. Goodbye!
 ```
 
 ## Project Structure
