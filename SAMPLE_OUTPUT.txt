@@ -1,0 +1,98 @@
+AmbedkarGPT - Sample Session Output
+=====================================
+
+This file shows what a typical session looks like when running the application.
+
+---
+
+🚀 Initializing AmbedkarGPT...
+
+📄 Loading speech.txt...
+✓ Loaded 1 document(s)
+
+✂️  Splitting text into chunks...
+✓ Created 5 text chunks
+
+🧠 Loading embedding model...
+✓ Embedding model ready
+
+💾 Creating vector database...
+✓ Vector database created and persisted
+
+🤖 Connecting to Ollama (Mistral 7B)...
+✓ Ollama connection successful
+
+🔗 Building QA chain...
+✓ QA chain ready
+
+============================================================
+🎯 AmbedkarGPT is ready! Ask questions about the speech.
+Type 'quit' or 'exit' to end the session.
+============================================================
+
+❓ Your question: What is the real remedy according to Ambedkar?
+
+🔍 Searching and generating answer...
+
+💡 Answer:
+According to the text, the real remedy is to destroy the belief in the 
+sanctity of the shastras. Ambedkar argues that you cannot expect to succeed 
+if you allow the shastras to continue to be held as sacred and infallible. 
+He states that you must take a stand against the scriptures - either stop 
+the practice of caste or stop believing in the shastras, but you cannot 
+have both.
+
+📚 (Based on 3 relevant text chunks)
+------------------------------------------------------------
+
+❓ Your question: What analogy does he use about social reform?
+
+🔍 Searching and generating answer...
+
+💡 Answer:
+Ambedkar uses the analogy of a gardener to describe social reform. He 
+compares the work of social reform to a gardener who is constantly pruning 
+the leaves and branches of a tree without ever attacking the roots. This 
+suggests that superficial reforms don't address the fundamental problem, 
+which is the belief in the shastras.
+
+📚 (Based on 3 relevant text chunks)
+------------------------------------------------------------
+
+❓ Your question: What is the real enemy?
+
+🔍 Searching and generating answer...
+
+💡 Answer:
+According to the text, the real enemy is the belief in the shastras. 
+Ambedkar emphasizes that as long as people believe in the sanctity of 
+the shastras, they will never be able to get rid of caste. The problem 
+is not just social reform, but overthrowing the authority of the shastras.
+
+📚 (Based on 3 relevant text chunks)
+------------------------------------------------------------
+
+❓ Your question: Can you have both caste practice and belief in shastras?
+
+🔍 Searching and generating answer...
+
+💡 Answer:
+No, according to Ambedkar, you cannot have both. He explicitly states: 
+"Either you must stop the practice of caste or you must stop believing 
+in the shastras. You cannot have both." This is a central point in his 
+argument about the need to challenge the authority of religious texts.
+
+📚 (Based on 3 relevant text chunks)
+------------------------------------------------------------
+
+❓ Your question: exit
+
+👋 Thanks for using AmbedkarGPT. Goodbye!
+
+---
+
+Notes:
+- Initialization takes 5-10 seconds (first run may take 30s for model download)
+- Each question takes 2-3 seconds to process
+- Answers are grounded in the retrieved text chunks
+- The system retrieves the top 3 most relevant chunks for each question

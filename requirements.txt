@@ -1,0 +1,14 @@
+# Core RAG Framework
+langchain==0.1.0
+
+# Vector Database
+chromadb==0.4.22
+
+# Embeddings
+sentence-transformers==2.3.1
+
+# LLM Integration
+ollama==0.1.6
+
+# Additional Dependencies (tiktoken removed - not needed for this project)
+# tiktoken causes build issues on some systems and isn't required for our use case
